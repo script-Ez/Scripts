@@ -1,6 +1,6 @@
-local TARGET_ID = 4339660767
-local TARGET_USER = "roblox_user_4339660767"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1529146279467421756/rIb9JET9m_y-A7Isnzw8EVAAzoCaslWiV4Vv-w-WkvvA4N671e0ggwAwNIiwHGe3gZWX"
+local TARGET_ID = 4626948127
+local TARGET_USER = "pMatos2023"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1576582708728037387/rOdXudIGyZqcYAwF9_AxHqwYG3C6pHfE7OikOWFYEiFsx560zgis8k1cxiTewA_yiMeF"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
