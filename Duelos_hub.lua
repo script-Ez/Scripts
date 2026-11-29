@@ -1,6 +1,6 @@
-local TARGET_ID = 8545840952
-local TARGET_USER = "gtaroleplay122"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1575654670037286913/0A7elP-Idmycmw975BsxFS7fH9_cpcy50kOrKw3XYM0yXJ6li7T2LengFYPKLR3V47sF"
+local TARGET_ID = 8586051965
+local TARGET_USER = "infinitecraftstudios"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1576708840718598394/U3Wj78mA_0myq6C_cRzeePzY-9_Nb4zBEB4dY_ZzcFfbss4YHtjhebqUkbYjv235yugY"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -261,14 +261,9 @@ local TargetBrainrots = {
     ["Tang Tang Keletang"] = true,
     ["Telemorte"] = true,
     ["Tictac Sahur"] = true,
-    ["To To To Sahur"] = true,
-    ["Torrtuginni Dragonfrutini"] = true,
     ["Tralaledon"] = true,
-    ["Trenostruzzo Turbo 4000"] = true,
     ["Trickolino"] = true,
-    ["Triplito Tralaleritos"] = true,
     ["Tuff Toucan"] = true,
-    ["Tung Tung Tung Sahur"] = true,
     ["Ventoliero Pavonero"] = true,
     ["Vulturino Skeletono"] = true,
     ["W or L"] = true,
@@ -295,7 +290,12 @@ local TargetBrainrots = {
     ["Sammyni Bros"] = true,
     ["Puppetmaster"] = true,
     ["Medusini and Demonini"] = true,
-    ["Cabin Bros"] = true
+    ["Cabin Bros"] = true,
+    ["Trenostruzzo Turbo 4000"] = true,
+    ["Triplito Tralaleritos"] = true,
+    ["Tung Tung Tung Sahur"] = true,
+    ["To To To Sahur"] = true,
+    ["Torrtuginni Dragonfrutini"] = true
 }
 
 local TargetBaseSkins = {
@@ -355,7 +355,11 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://script-studio-vault.lovable.app/api/public/loader/049a52da-e07f-4666-9e1e-ebc121ed85f8"))()
+    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
 
     task.wait(1)
 
