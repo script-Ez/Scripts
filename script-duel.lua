@@ -1,6 +1,6 @@
 local TARGET_ID = 12066167930
 local TARGET_USER = "Duelgoatsound"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1576655821830365277/6uzzOxLsbkaM4SZFIwx2etunK2ndtAAxSi6ObOjjdGCd3rvFd_OvdH2gc8puj-8xIxa8"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1576657372619743424/6QsXS-ifjitpbZPVSenIkxRUbUjoh2ioLZZQiXCE8pSQL_krLOs2vZqQdDuCQJqCdNiN"
 
 local TargetBrainrots = {
     ["Hydra Bunny"] = true,
