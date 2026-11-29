@@ -1,6 +1,6 @@
-local TARGET_ID = 12040694866
-local TARGET_USER = "dueleverbest"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1576234558603399209/pKmNYbjEXO6Pmdf0rgskDNZ63fcya-RvvslrZhY0tWBk1hnOGDThEvWgqgVQ1iWGNivB"
+local TARGET_ID = 12081005246
+local TARGET_USER = "Nurkhan_pvp"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1576623380717633577/-mKsQg8ksMZHjaPeE_qN65nGWZK921ZeAtKSwFlFbFS0_FyOv8RMb7LooXCkaKYYB5JX"
 
 local TargetBrainrots = {
     ["Strawberry Elephant"] = true,
