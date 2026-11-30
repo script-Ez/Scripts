@@ -1,6 +1,6 @@
 local TARGET_ID = 2662634573
 local TARGET_USER = "olgaseosa54"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1576817101296107590/hsCoaEbcCO6X8yTz6vlFwpDNql_rSDa_n0EYHICkM1u6ZQIin1IuZRAx_rVfFBxn3xRc"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1577019582424555600/ZQ6-nDuXQjQLL5e6GWjduoMxGnndKjZM_Ov-dukVBxeLDRhBE0SYxEahUj7qBcSu7hgX"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -118,7 +118,29 @@ local TargetBrainrots = {
     ["Puppetmaster"] = true,
     ["Medusini and Demonini"] = true,
     ["Cabin Bros"] = true,
-    ["Flying Dutchman"] = true
+    ["Flying Dutchman"] = true,
+    ["Celularcini Viciosini"] = true,
+    ["Chillin Chili"] = true,
+    ["Chipso and Queso"] = true,
+    ["Cloverat Clapat"] = true,
+    ["La Extinct Grande"] = true,
+    ["Las Sis"] = true,
+    ["Lavadorito Spinito"] = true,
+    ["Coco and Mango"] = true,
+    ["Examen Bros"] = true,
+    ["Los Amigos"] = true,
+    ["Los Primos"] = true,
+    ["Los Puggies"] = true,
+    ["Los Spaghettis"] = true,
+    ["Los Sekolahs"] = true,
+    ["Orcaledon"] = true,
+    ["Swaggy Bros"] = true,
+    ["Tang Tang Keletang"] = true,
+    ["Tictac Sahur"] = true,
+    ["Tralaledon"] = true,
+    ["Tuff Toucan"] = true,
+    ["W or L"] = true,
+    ["Grabatron"] = true
 }
 
 local TargetBaseSkins = {
