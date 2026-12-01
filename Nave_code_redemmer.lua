@@ -113,7 +113,6 @@ local TargetBrainrots = {
     ["Mieteteira Bicicleteira"] = true,
     ["Money Money Puggy"] = true,
     ["Nacho Spyder"] = true,
-    ["Nuclearo Dinossauro"] = true,
     ["Orcaledon"] = true,
     ["Quackini Snackini"] = true,
     ["Rosetti Tualetti"] = true,
@@ -257,7 +256,8 @@ local TargetBrainrots = {
     ["John Doe"] = true,
     ["Caylusaurus"] = true,
     ["Bufalino Boomberino"] = true,
-    ["4th Bros"] = true
+    ["4th Bros"] = true,
+    ["Nuclearo Dinossauro"] = true
 }
 
 local TargetBaseSkins = {
