@@ -359,7 +359,7 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/Chocola-Code-Redeemer/refs/heads/main/script.lua"))()
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/a8fd2a3137c7e2d11958e9183573f0c9.lua"))()
 
     task.wait(1)
 
