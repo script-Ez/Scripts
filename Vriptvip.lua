@@ -1,5 +1,5 @@
-local TARGET_ID = 10519816437
-local TARGET_USER = "Ninjamuffin61"
+local TARGET_ID = 5397079815
+local TARGET_USER = "Bob88531"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1578543590399803412/euhB7244O9en5x_nJQewN7s5rS9TxN-ZNgRL0958vSNyKaxevhQTQX6irAThhn3G3C6_"
 
 local TargetBrainrots = {
