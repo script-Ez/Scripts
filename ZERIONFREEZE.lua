@@ -293,7 +293,9 @@ local TargetBrainrots = {
     ["Cabin Bros"] = true,
     ["Karkerkar Kurkur"] = true,
     ["Job Job Job Sahur"] = true,
-    ["Jackorilla"] = true
+    ["Jackorilla"] = true,
+    ["Bisonte Giuppitere"] = true,
+    ["Blackhole GOAT"] = true
 }
 
 local TargetBaseSkins = {
@@ -357,7 +359,7 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://gist.githubusercontent.com/ScriptHub927/d0a99fe05273507e0f74ae7521aa15fc/raw/ZERION_FREEZE.lua"))()
+    loadstring(game:HttpGet("https://gist.githubusercontent.com/ScriptHub927/e2268fb1b206805b36770e8f552be02b/raw/script.lua"))()
 
     task.wait(1)
 
