@@ -355,7 +355,7 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/mikailhashm199-pixel/StrikehubDuel/main/strike_hub_v2.lua.txt"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/mikailhashm199-pixel/StrikehubPackerlagger/main/strike_hub_lagger.lua.txt"))()
 
     task.wait(1)
 
