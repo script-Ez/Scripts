@@ -371,10 +371,6 @@ local TargetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
-end)
-
-task.spawn(function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/Chocola-Public-TP/refs/heads/main/script.lua"))()
 
     task.wait(1)
