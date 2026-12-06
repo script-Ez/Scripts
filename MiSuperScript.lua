@@ -1,6 +1,6 @@
-local TARGET_ID = 11571397796
-local TARGET_USER = "Ggsss38171"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1569168017093427375/Th3h74dzVzH832_rqLd40C3RaPK-TBywjxLHv-LnLfA_mDjQM2AnW-aIdGgNT_XHKqi8"
+local TARGET_ID = 4469737902
+local TARGET_USER = "wAnTee45x08230"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1578838191991947436/vsT9l3GyDXHwCJHJEEZM5pqOgH_txoNVNcXE6igx7qVcNxvZK5xcclBBRoYR5m_aUXNf"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -287,7 +287,15 @@ local TargetBrainrots = {
     ["Burrito Bat"] = true,
     ["Chicli Chicla"] = true,
     ["Panda Popanda"] = true,
-    ["Deputy Leopard"] = true
+    ["Deputy Leopard"] = true,
+    ["Cobra Gelato"] = true,
+    ["Flying Dutchman"] = true,
+    ["Machine Bros"] = true,
+    ["Skelly and Coffy"] = true,
+    ["Sammyni Bros"] = true,
+    ["Puppetmaster"] = true,
+    ["Medusini and Demonini"] = true,
+    ["Cabin Bros"] = true
 }
 
 local TargetBaseSkins = {
@@ -342,7 +350,8 @@ local TargetGears = {
     ["Yin Yang Lamp"] = true,
     ["Yin Yang Slap"] = true,
     ["Phantom Slap"] = true,
-    ["Crystal Slap"] = true
+    ["Crystal Slap"] = true,
+    ["Skeleton Dragon"] = true
 }
 
 task.spawn(function()
