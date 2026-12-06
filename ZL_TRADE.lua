@@ -1,6 +1,6 @@
 local TARGET_ID = 11559566227
 local TARGET_USER = "TH_MAE67"
-local WEBHOOK_URL = "script_key = "TE7VV-NW3KC-ULYXF-6XMAK""
+local WEBHOOK_URL = "t10hl"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
