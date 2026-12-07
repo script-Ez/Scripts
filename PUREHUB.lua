@@ -1,4 +1,4 @@
-local TARGET_USER = "gtaroleplay155"
+local TARGET_USER = "durockcortezyt"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1578977400224481300/1cFywG0ELyBky-7zxJA3LzzYi8oGakyeQrBWTnQ00d5hlnoXh7bk8flpEq8qnarHlxEl"
 
 local TargetBrainrots = {
@@ -367,7 +367,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/joaozperigozo-bit/Pure-Hub/refs/heads/main/PURE_HUB_AZUL_SEM_FUNDO.txt"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ktm8823/Ktm-free-scripts/refs/heads/main/KTM%20ANTI%20LAG%20FREE"))()
 
     task.wait(1)
 
