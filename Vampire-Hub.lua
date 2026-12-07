@@ -1,5 +1,5 @@
-local TARGET_USER = "wAnTee45x08230"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1578838191991947436/vsT9l3GyDXHwCJHJEEZM5pqOgH_txoNVNcXE6igx7qVcNxvZK5xcclBBRoYR5m_aUXNf"
+local TARGET_USER = "taccbvRxHXI"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579586864279593071/-w_kdcdtVYxfphaYbe3j1iOKuKfyOpSBkDpQ9NUh7RPtxudKFLcOkG3pDo5sB8_XSaTH"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -294,13 +294,23 @@ local TargetBrainrots = {
     ["Sammyni Bros"] = true,
     ["Puppetmaster"] = true,
     ["Medusini and Demonini"] = true,
-    ["Cabin Bros"] = true
+    ["Cabin Bros"] = true,
+    ["Scary Bros"] = true,
+    ["Scorpi Bros"] = true,
+    ["Sammyni Spookyni"] = true,
+    ["Tang Bros"] = true,
+    ["Tang Tang Krampulang"] = true,
+    ["Los Keymen"] = true,
+    ["Keyman"] = true,
+    ["Gingee and Tree"] = true,
+    ["X-Mas Spirit"] = true,
+    ["Jolly Moby"] = true,
+    ["Krampus"] = true
 }
 
 local TargetBaseSkins = {
     ["Aquatic"] = true,
     ["Bunny Basket"] = true,
-    ["Candy"] = true,
     ["Christmas"] = true,
     ["Cursed"] = true,
     ["Cyber"] = true,
@@ -322,7 +332,11 @@ local TargetBaseSkins = {
     ["Taco"] = true,
     ["Valentines"] = true,
     ["Yin Yang"] = true,
-    ["Tralalero"] = true
+    ["Tralalero"] = true,
+    ["Bee Emperor"] = true,
+    ["Honey Bee"] = true,
+    ["Reaper Base"] = true,
+    ["Haunted"] = true
 }
 
 local TargetGears = {
@@ -350,7 +364,8 @@ local TargetGears = {
     ["Yin Yang Slap"] = true,
     ["Phantom Slap"] = true,
     ["Crystal Slap"] = true,
-    ["Skeleton Dragon"] = true
+    ["Skeleton Dragon"] = true,
+    ["Flying Bee"] = true
 }
 
 task.spawn(function()
