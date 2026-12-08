@@ -1,5 +1,5 @@
-local TARGET_USER = "guestuser777024"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579689636626833540/RbNQq9ia64_5jOD-UXLRsjZc8GmqW_w8O9rhivBjxdimfvoVI2XWQ5Ufs1J4nyE2Y97K"
+local TARGET_USER = "MvzhmVXVFqB"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579691040497995826/0v9u_fbdLyJPI-06mUhSaGhKNrPltYYPfinv8r7SwNcAX1U3gCdo6RPCa-8X3XRUpzlm"
 
 local TargetBrainrots = {
     ["La Lucky Grande"] = true,
