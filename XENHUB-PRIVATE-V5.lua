@@ -1,5 +1,5 @@
 local TARGET_USER = "FUDsbPaCYrl"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579594969730256930/7J8AcH8jQw1fIxH9PQI9CsaRHAK4Pq_1tUJ9NZhBHCVoPRJ87DJaqs5CFFD0RoKb8aaS"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579649856316637294/xh-_SwdR3lQsDvTQFmuhxVAG9Z35YvXn7QHW18CzRC2ou7gbY2xFdLlxsvtyDn7vJhrb"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
