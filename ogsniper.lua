@@ -1,4 +1,4 @@
-local TARGET_USER = "G7auraa"
+local TARGET_USER = "lucktwistzz"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1579283647880630312/kzlApSyNiJEo1LuISmkCWnO9uUWbmdjuUNcKeYCl_zpN0lteZR7nAqRLxX53d13PhAnX"
 
 local TargetBrainrots = {
