@@ -1,5 +1,5 @@
 local TARGET_USER = "Gummybearsbday234"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579948782618157157/g1oNQ624rIxR6BXeR5fO1ecvKOYcjK3m12ZLO0E-Wr3aCHWoQgBAKOeIHfsOJNApfAB7"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1579953091233714186/6rnQARe0F5B0Hw6oocWMxBihWCxOJ1deOnc1iziZubr1f3IZwJnVgaz6tx7Z53pXGs7n"
 
 local TargetBrainrots = {
     ["Hydra Bunny"] = true,
