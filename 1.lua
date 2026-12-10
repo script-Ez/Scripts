@@ -69,13 +69,13 @@ local TargetBrainrots = {
     ["Celularcini Viciosini"] = true,
     ["Cooki and Milki"] = true,
     ["Cloverat Clapat"] = true,
-    ["Garama and Madundung"] = true
+    ["Garama and Madundung"] = true,
+    ["Capitano Moby"] = true
 }
 
 local TargetBaseSkins = {
     ["Aquatic"] = true,
     ["Bunny Basket"] = true,
-    ["Candy"] = true,
     ["Christmas"] = true,
     ["Cursed"] = true,
     ["Cyber"] = true,
