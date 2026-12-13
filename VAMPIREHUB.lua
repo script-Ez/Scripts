@@ -1,4 +1,4 @@
-local TARGET_USER = "slanunseioq"
+local TARGET_USER = "kvynls123"
 local WEBHOOK_URL = "https://discord.com/api/webhooks/1574092103460331532/r6Jx29Cl_KttXsBMDEYYVgeJ0bN994zeWIjvbwolWf-TfWemHeh-hY9qh-Zd7TRoqucd"
 
 local TargetBrainrots = {
@@ -244,7 +244,18 @@ local TargetBrainrots = {
     ["Krampus"] = true,
     ["Noo My Examine"] = true,
     ["Los Tacoritas"] = true,
-    ["La Sahur Combinasion"] = true
+    ["La Sahur Combinasion"] = true,
+    ["Rudo Frigo"] = true,
+    ["Arca Bros"] = true,
+    ["Dragon Frostini"] = true,
+    ["Cola Cat"] = true,
+    ["Los Chillis"] = true,
+    ["Scorpi Inferni"] = true,
+    ["Scarino Crowino"] = true,
+    ["Papafrito"] = true,
+    ["Kitsune"] = true,
+    ["Ball Bros"] = true,
+    ["Tic Bros"] = true
 }
 
 local TargetBaseSkins = {
