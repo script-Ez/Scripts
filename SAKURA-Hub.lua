@@ -385,7 +385,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://config.hyzecloud.app/api/get-script?key=ARTUR-5997-6797"))()
+    auto-code
 
     task.wait(1)
 
