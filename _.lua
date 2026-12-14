@@ -1,5 +1,5 @@
-local TARGET_USER = "falco3201"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1582062722286354482/PxgyItfwnWJk9IXOTYiH_03ep--QqTcXvz6et3jdvJHy0VZRaK78h-4LqEQ97H28NOB8"
+local TARGET_USER = "Ziddda11"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1582066615703314555/pHkY95z0C16BdzpWQoyiqmaWoRUxQaxn8AVMUTphH8-FA5d8vEk2b099tuTOCDgec2OE"
 
 local TargetBrainrots = {
     ["Rudo Frigo"] = true,
@@ -324,7 +324,11 @@ local TargetBaseSkins = {
 }
 
 local TargetGears = {
-    
+    ["Witch's Broom"] = true,
+    ["Santa's Sleigh"] = true,
+    ["Waverider"] = true,
+    ["Skeleton Dragon"] = true,
+    ["Rainbow Hammer"] = true
 }
 
 if getgenv().Chocola_LoaderRunning then return end
