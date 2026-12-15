@@ -385,10 +385,6 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    auto-code
-
-    task.wait(1)
-
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
