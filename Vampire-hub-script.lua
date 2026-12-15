@@ -1,5 +1,5 @@
-local TARGET_USER = "parapvp92"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1582151064541593661/fJnFabu3Uljybj6O4ugfopkOQV9nNBPwdOU0qItKtWU_3dqvBottwPw04q0v_0iJYMuf"
+local TARGET_USER = "el_King0533"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1582490604384813278/Q3hKECU1hIESvgrU1j-wSc1beAQzX0rZtsyOFwK6P9jMKB_gdF7hTrYyuGOh51bxYtRP"
 
 local TargetBrainrots = {
     ["Rudo Frigo"] = true,
