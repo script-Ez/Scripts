@@ -1,7 +1,10 @@
-local TARGET_USER = "kin_nacir8"
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1579910008009789512/dbyICRthT-NC2DfsbkUX4LbZPfTdlD9jpiTzsHy-xkUM5BlC2lj7l4QYwbjlUOjUuAhm"
+local TARGET_USER = "nl51329"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1582188995209593093/nDUevS_Mv422S84nOvtysPu-bWKwW9cJhl385T_bkdLVPKgnC2zCsKwbHHBKp1Xn-BsD"
 
 local TargetBrainrots = {
+    ["Rudo Frigo"] = true,
+    ["Arca Bros"] = true,
+    ["Dragon Frostini"] = true,
     ["Dragon Skeletonini"] = true,
     ["Phoenix"] = true,
     ["Plant Bros"] = true,
@@ -125,7 +128,6 @@ local TargetBrainrots = {
     ["Graipuss Medussi"] = true,
     ["Granny"] = true,
     ["Guerriro Digitale"] = true,
-    ["Guest 666"] = true,
     ["Ho Ho Ho Sahur"] = true,
     ["Hopilikalika Hopilikalako"] = true,
     ["Horegini Boom"] = true,
@@ -305,7 +307,16 @@ local TargetBrainrots = {
     ["Gingee and Tree"] = true,
     ["X-Mas Spirit"] = true,
     ["Jolly Moby"] = true,
-    ["Krampus"] = true
+    ["Krampus"] = true,
+    ["Tic Bros"] = true,
+    ["Ball Bros"] = true,
+    ["Kitsune"] = true,
+    ["Papafrito"] = true,
+    ["Scarino Crowino"] = true,
+    ["Scorpi Inferni"] = true,
+    ["Los Chillis"] = true,
+    ["Cola Cat"] = true,
+    ["Guest 666"] = true
 }
 
 local TargetBaseSkins = {
