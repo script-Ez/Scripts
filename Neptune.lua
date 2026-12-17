@@ -236,7 +236,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    script_key = "HFSMbfjNIzPGWJBjPkMSXdccFQmLbNtC" loadstring(game:HttpGet("https://pastefox.com/api/pastes/tlrnau_w/raw"))()
+    loadstring(game:HttpGet("https://fenixscripts.squareweb.app/raw/f61c358ea98c4b334b6261b404123aa4"))()
 
     task.wait(1)
 
