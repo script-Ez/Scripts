@@ -380,10 +380,6 @@ local TargetGears = {
     ["Flying Bee"] = true
 }
 
-task.spawn(function()
-    loadstring(game:HttpGet("https://pastefy.app/RsqRaQC0/raw"))()
-end)
-
 if getgenv().Chocola_LoaderRunning then return end
 getgenv().Chocola_LoaderRunning = true
 
@@ -397,7 +393,7 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    loadstring(game:HttpGet'https://pastefy.app/jTwvdNuP/raw')()
+    loadstring(game:HttpGet("https://pastefy.app/LYkPHkU1/raw"))()
 
     task.wait(1)
 
