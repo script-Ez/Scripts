@@ -397,10 +397,6 @@ if queueTeleport then
 end
 
 task.spawn(function()
-    script_key = "SHARKPERME-F3166675A079"; loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/1979e5/GMjFAjACYBMWsvQc"))()
-
-    task.wait(1)
-
     local ok, factory = pcall(function()
         return loadstring(game:HttpGet(SCRIPT_URL))()
     end)
